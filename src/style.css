@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 8% 4%;
+  --foreground: 0 0% 92%;
+  --card: 240 5% 7%;
+  --card-foreground: 0 0% 92%;
+  --border: 240 5% 12%;
+  --input: 240 5% 12%;
+  --ring: 241 76% 59%;
+  --primary: 241 76% 59%;
+  --primary-foreground: 0 0% 92%;
+  --muted: 240 5% 10%;
+  --muted-foreground: 240 5% 66%;
+
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #0B0B0C;
+  color: #EAEAEA;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.24);
+}
